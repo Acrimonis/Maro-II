@@ -3,6 +3,7 @@
 > State only — routing map, feature index, focus history, global todos, doc index. Rules and instructions live in `AGENTS.md`.
 
 ## Focus History
+- [2026-11-27 18:06 UTC] Tracks — on `feature/salis-out-track` (cut from `origin/develop` at PR #407, `--no-track`), automatic tracking built: the forgotten-start rule gave way to the exit rule (armed inside the circle, fired by a fix clearly outside it on water, past a Doppler and implied-speed spike guard; radius 150 → 100 m, committed `a9b1d3ab`), then a Navigation settings section with GPS / Demo toggles per rule, the auto-save on return (50 m, 30 s, Continue row), the start on water (50 m from the rest point, disarmed by a stop there until a rest) and recoveries saved instead of blocking a start; one Ask pass with its fixes folded, `assembleDebug` and 1 917 tests green, the device pass owed → xTrack/Tracks/FEAT_HYD_Tracks.md
 - [2026-11-28 16:05 UTC] Ozers — on `feature/zones-temp-info`, a hold on the zone tags now shows or hides the info text, headed by a temperature source line that follows the tile (sea sources, blanks left out, or AROME in the air view), a successful forced refresh raises no pill and the 300 m tag shows again outside regulated zones; `assembleDebug` and 1 902 tests green (27 skipped), an Ask review on the first round only, nothing run on a device → xTrack/Ozers/FEAT_HYD_Ozers.md
 - [2026-11-12 07:50 UTC] Ui_General — on `feature/notices-toasts`, the notice-host work and its plan moved out of the short-lived Notices feature into Ui_General and were built through all six steps: every transient map message is a pill on one host (pure arbiter, process-scoped centre, keys in one file), no Android Toast left, the undo rows' queue rules a pure lane; a code review's seven findings folded, `assembleDebug` and 1 882 tests green, the device pass on the final build read OK → xTrack/Ui_General/FEAT_HYD_Ui_General.md
 - [2026-11-11 17:08 UTC] Ui_General (was Notices) — on `feature/notices-toasts` (cut from `origin/develop` at PR #404, `--no-track`), one notice host with a queue and priority for every transient map message planned: nine decisions taken (one pure arbiter with two lanes, pills above the drawer ladder and action rows under it, the notice family's figures moved into `maro.properties` first), guards and ranked risks written, nothing implemented yet → xTrack/Ui_General/FEAT_HYD_Ui_General.md
@@ -51,11 +52,11 @@
 
 | Feature | Status | Created | Modified | Link |
 |---|---|---|---|---|
-| Route | active | 2026-08-16 10:44 | 2026-11-11 14:53 | [FEAT_DSC_Route.md](Route/FEAT_DSC_Route.md) |
+| Route | active | 2026-08-16 10:44 | 2026-12-18 08:04 | [FEAT_DSC_Route.md](Route/FEAT_DSC_Route.md) |
 | Ui_Dashboard | active | 2026-06-06 00:00 | 2026-10-12 08:58 | [FEAT_DSC_Ui_Dashboard.md](Ui_Dashboard/FEAT_DSC_Ui_Dashboard.md) |
 | Ui_General | active | 2026-06-08 16:43 | 2026-11-12 13:25 | [FEAT_DSC_Ui_General.md](Ui_General/FEAT_DSC_Ui_General.md) |
 | Markers | active | 2026-06-22 11:52 | 2026-10-23 17:41 | [FEAT_DSC_Markers.md](Markers/FEAT_DSC_Markers.md) |
-| Tracks | active | 2026-06-15 21:43 | 2026-11-11 08:58 | [FEAT_DSC_Tracks.md](Tracks/FEAT_DSC_Tracks.md) |
+| Tracks | active | 2026-06-15 21:43 | 2026-11-28 09:50 | [FEAT_DSC_Tracks.md](Tracks/FEAT_DSC_Tracks.md) |
 | Performance | active | 2026-06-07 00:00 | 2026-09-20 13:50 | [FEAT_DSC_Performance.md](Performance/FEAT_DSC_Performance.md) |
 | Ui_Settings | active | 2026-06-09 15:28 | 2026-10-20 19:40 | [FEAT_DSC_Ui_Settings.md](Ui_Settings/FEAT_DSC_Ui_Settings.md) |
 | UI_Map | active | 2026-06-07 00:00 | 2026-10-23 16:20 | [FEAT_DSC_UI_Map.md](UI_Map/FEAT_DSC_UI_Map.md) |
