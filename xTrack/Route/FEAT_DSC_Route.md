@@ -2,7 +2,7 @@
 name: Route
 status: active
 created: 2026-08-16 10:44
-modified: 2026-11-11 14:53
+modified: 2026-12-18 08:04
 ---
 
 # Feature: Route
@@ -212,6 +212,7 @@ The live numbered requirements — added after the master book was retired; the 
 
 One list, newest first: everything the Route feature has planned and **not yet implemented**. The device passes are the user's own and stand in their own section at the end of this file.
 
+- [ ] **Code health left by the October search review** — six private local coordinate frames that could be one; the even-odd point-in-polygon loop written three times; one value set repeated four times in the final routing step. Found in the review notes of `xxArchive/261027_FEAT_PLN_Route_search-perf-evaluation.md`, never carried into a live todo.
 - [ ] **The any-angle coarse search — P3 and P5** — Evolutive + (`evolutive_plus`) is the shipped default since 2026-11-01 (`route.engine.id`), so P3 and P5 have their ground; P6 is done (§16, §17). P2 landed 2026-11-01: the five named suites walk both searches and every assertion holds on the any-angle walk; the lone-turn test (`AnyAngleWalkTest`) asserts no turn slides to a saving at or above `route.approach.lone.minSavedSec`, because the literal property — no vertex with slack — fails on that fixture (98.9 m, the raster's priced rim keeping the tangent row off the true disc) and the fixture shows no A\* contrast; the literal property is dropped on the user's word (2026-11-01), the slack being the grid's rounding. Open: P3: one pricing for steps and chords (§4.1's deviation), the `bound`/`full`/`reopen` knobs deleted, the fixtures re-baselined, R96 and the destination-rate convention text rewritten; P5 only on a counter at zero → [`261029_FEAT_PLN_Route_any-angle-search.md`](261029_FEAT_PLN_Route_any-angle-search.md)
 
 - [ ] **Parked — the coast-boxed end** — an end in an inlet or a marina basin whose way out the coast margin (`route.avoid.obstacle.marginM`) seals fails as no path on every engine, both ways (`RouteCoastBoxedEndTest`, two `@Ignore` reproductions, the routing width cell-dependent: about 120 m on the evolutive rows, 200 m on `avoid`); none of the user's markers hits it (2026-11-01 survey, `RouteBoxedEndSurveyTest`, `-Dmaro.boxedEnds=true`). Built only when a real end fails: a failure-triggered, end-local re-open of margin-barred water down to the coastline, honoured by the pull, the fine pass, the corner pass and the approach pass → [`261020_FEAT_PLN_Route_end-approach.md`](261020_FEAT_PLN_Route_end-approach.md)
